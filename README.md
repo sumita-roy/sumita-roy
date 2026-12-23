@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Sumita
 
-<!--
-**sumita-roy/sumita-roy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a marketing and growth strategist with 12+ years of experience in demand generation, go-to-market strategy and revenue growth. I can build the strategy and run it.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Go-to-market strategy and launch planning
+- Demand generation and pipeline growth
+- Lifecycle email and WhatsApp journeys
+- AI-enabled marketing systems and automation
+- Sales and marketing alignment
+
+## Sectors
+
+B2B SaaS, higher education and EdTech, research and academic publishing, healthcare, aviation and travel, professional training.
+
+## Featured project
+
+[Nurture automation](https://github.com/sumita-roy/nurture-automation): how I directed an AI-assisted build of email and WhatsApp journeys, with a reusable skill and checklist.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/sumita-roy)
